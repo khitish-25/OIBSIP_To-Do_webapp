@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Verdana, sans-serif;
+  background: #1a1a2e;
+  color: #e8e8e8;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #f4a300;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.input-area {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  background: #16213e;
+  color: #fff;
+}
+
+.input-area input::placeholder {
+  color: #888;
+}
+
+.input-area button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #f4a300;
+  color: #1a1a2e;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.input-area button:hover {
+  background: #ffbf3f;
+}
+
+.board {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.column {
+  background: #16213e;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.column h2 {
+  color: #f4a300;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  border-bottom: 2px solid #0f3460;
+  padding-bottom: 8px;
+}
+
+.task {
+  background: #0f3460;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.task-text {
+  font-size: 1rem;
+  word-break: break-word;
+}
+
+.task-time {
+  font-size: 0.75rem;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.task-actions button {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  color: #fff;
+}
+
+.complete-btn {
+  background: #00b894;
+}
+
+.undo-btn {
+  background: #533483;
+}
+
+.edit-btn {
+  background: #0f3460;
+  border: 1px solid #f4a300;
+}
+
+.delete-btn {
+  background: #e94560;
+}
+
+.empty-msg {
+  color: #888;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 650px) {
+  .board {
+    grid-template-columns: 1fr;
+  }
+}
